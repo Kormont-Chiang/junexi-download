@@ -2,10 +2,10 @@
 
 > 这个仓库只放安装包，不含源码（源码在私有仓库 junexi）。
 
-## 最新版 v1.14.24（消融实验版）
+## 最新版 v1.14.25（消融实验版）
 
-- 完整版（含 OCR，推荐）：JuneXi-Setup-1.14.24-full.exe（89.6 MB）
-- 轻量版：JuneXi-Setup-1.14.24.exe（51.1 MB）
+- 完整版（含 OCR，推荐）：JuneXi-Setup-1.14.25-full.exe（89.6 MB）
+- 轻量版：JuneXi-Setup-1.14.25.exe（51.1 MB）
 
 下载地址：https://github.com/Kormont-Chiang/junexi-download/releases/latest
 
